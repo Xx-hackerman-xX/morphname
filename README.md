@@ -1,3 +1,7 @@
+# this don't work anymore btw sorry </333
+
+---
+
 # morphname
 does stuff to make your worm name increment magically
 
